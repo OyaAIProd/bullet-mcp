@@ -1,5 +1,7 @@
 # 🎯 bullet-mcp - Validate Bullet Points with Confidence
 
+[![SafeSkill 92/100](https://img.shields.io/badge/SafeSkill-92%2F100_Verified%20Safe-brightgreen)](https://safeskill.dev/scan/chaos2555-bullet-mcp)
+
 ## 🚀 Getting Started
 
 Welcome to bullet-mcp! This tool helps you validate your bullet points based on cognitive research. Improve your writing with scores and actionable feedback.
